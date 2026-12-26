@@ -6,7 +6,6 @@ This project analyzes delivery order data to understand order trends, delivery p
 ## Tools Used
 - SQL Server
 - Power BI
-- Microsoft Excel
 
 ## SQL Analysis
 1. Total Orders
