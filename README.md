@@ -28,6 +28,17 @@ An interactive dashboard was created to visualize key performance indicators and
 ## Project Files
 - delivery_analysis.sql – SQL queries used for analysis.
 - Power BI Dashboard – Interactive report.
+- ## Project Files
+- delivery_analysis.sql – SQL queries used for data analysis.
+- Delivery_Analytics_Report.pdf – Power BI dashboard report.
+- Delivery_Analytics.pbix – Editable Power BI project file.
+
+## Dashboard Highlights
+- Total Orders
+- Delivery Success Rate
+- City-wise GMV
+- Day vs Night Orders
+- Refund Rate
 
 ## Author
 Data Analytics Project
