@@ -40,5 +40,31 @@ An interactive dashboard was created to visualize key performance indicators and
 - Day vs Night Orders
 - Refund Rate
 
+## Project Files
+
+- `delivery_analysis.sql` – SQL queries used for data analysis.
+- `Delivery_Analytics.pbix` – Editable Power BI dashboard.
+- `Delivery_Analytics_Page1.pdf` – Dashboard report.
+- `Zippto Night Owl.pdf` – Business questions, answers, and SQL queries.
+
+## Key Analysis Areas
+
+- Order volume and delivery performance
+- Day vs Night order analysis
+- Average Order Value (AOV)
+- City-wise GMV
+- Refund rate
+- Night customer repeat rate
+- Free-delivery experiment analysis
+
+## Data Limitations
+
+Contribution margin and city-wise negative contribution margin could not be calculated because the required cost data was not available.
+
+## Tools Used
+
+- SQL Server
+- Power BI
+
 ## Author
 Data Analytics Project
